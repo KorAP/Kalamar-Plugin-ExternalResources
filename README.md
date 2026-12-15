@@ -1,6 +1,7 @@
 # Kalamar-Plugin-ExternalResources
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8425526.svg)](https://doi.org/10.5281/zenodo.8425526)
+[![Docker Pulls](https://img.shields.io/docker/pulls/korap/kalamar-plugin-externalresources)](https://hub.docker.com/r/korap/kalamar-plugin-externalresources)
 
 ## Description
 
